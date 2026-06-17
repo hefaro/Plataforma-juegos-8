@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Centro de Comando - Juegos Didácticos 8</title>
+    
+    <link rel="stylesheet" href="estilos.css">
+    
+    <link rel="manifest" href="manifest.json">
+    <meta name="theme-color" content="#0f172a">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+</head>
+<body>
+
+    <header>
+        <h1>Centro de <span>Comando</span></h1>
+        <p>Selecciona una misión e inicia la investigación tecnológica</p>
+        
+        <div class="filtros">
+            <button class="btn-filtro activo" id="btn-todos">Todos</button>
+            <button class="btn-filtro" id="btn-matematicas">Matemáticas</button>
+            <button class="btn-filtro" id="btn-geometria">Geometría</button>
+            <button class="btn-filtro" id="btn-estadistica">Estadística</button>
+        </div>
+    </header>
+
+    <main>
+        <div class="grid-juegos" id="contenedor-juegos">
+            </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 - Suite de Juegos Didácticos Interactivos</p>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+</html>

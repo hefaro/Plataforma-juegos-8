@@ -1,0 +1,184 @@
+/* Variables de diseño */
+:root {
+    --bg-principal: #0f172a;
+    --bg-tarjeta: #1e293b;
+    --texto-principal: #f8fafc;
+    --texto-secundario: #94a3b8;
+    --acento-neon: #0ea5e9;
+    --acento-hover: #38bdf8;
+    --borde: #334155;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: var(--bg-principal);
+    color: var(--texto-principal);
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Encabezado */
+header {
+    text-align: center;
+    padding: 2.5rem 1rem;
+    border-bottom: 1px solid var(--borde);
+    background: linear-gradient(180deg, #141e33 0%, var(--bg-principal) 100%);
+}
+
+header h1 {
+    font-size: 2.5rem;
+    font-weight: 700;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    text-shadow: 0 0 10px rgba(14, 165, 233, 0.3);
+}
+
+header h1 span {
+    color: var(--acento-neon);
+}
+
+header p {
+    color: var(--texto-secundario);
+    margin-top: 0.5rem;
+    font-size: 1.1rem;
+}
+
+/* Filtros */
+.filtros {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    padding: 1.5rem 1rem 0 1rem;
+}
+
+.btn-filtro {
+    background: var(--bg-tarjeta);
+    color: var(--texto-principal);
+    border: 1px solid var(--borde);
+    padding: 0.5rem 1rem;
+    border-radius: 20px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.btn-filtro.activo, .btn-filtro:hover {
+    background: var(--acento-neon);
+    border-color: var(--acento-neon);
+    box-shadow: 0 0 8px rgba(14, 165, 233, 0.4);
+    color: #000;
+    font-weight: 500;
+}
+
+/* Grid de Tarjetas */
+main {
+    flex: 1;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 2rem 1.5rem;
+    width: 100%;
+}
+
+.grid-juegos {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: 2rem;
+}
+
+/* Tarjetas */
+.tarjeta-juego {
+    background-color: var(--bg-tarjeta);
+    border: 1px solid var(--borde);
+    border-radius: 12px;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    transition: transform 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.tarjeta-juego:hover {
+    transform: translateY(-5px);
+    border-color: var(--acento-neon);
+    box-shadow: 0 10px 20px rgba(14, 165, 233, 0.1);
+}
+
+.tarjeta-header {
+    padding: 1.25rem 1.25rem 0 1.25rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.badge {
+    font-size: 0.75rem;
+    text-transform: uppercase;
+    font-weight: bold;
+    padding: 0.25rem 0.6rem;
+    border-radius: 4px;
+    background: rgba(14, 165, 233, 0.15);
+    color: var(--acento-hover);
+    border: 1px solid rgba(14, 165, 233, 0.3);
+}
+
+.tarjeta-body {
+    padding: 1rem 1.25rem 1.5rem 1.25rem;
+    display: flex;
+    flex-direction: column;
+    flex-grow: 1;
+}
+
+.tarjeta-body h3 {
+    font-size: 1.3rem;
+    margin-bottom: 0.5rem;
+}
+
+.tarjeta-body p {
+    color: var(--texto-secundario);
+    font-size: 0.95rem;
+    line-height: 1.5;
+    flex-grow: 1;
+    margin-bottom: 1.5rem;
+}
+
+.btn-jugar {
+    display: block;
+    text-align: center;
+    background-color: transparent;
+    color: var(--acento-neon);
+    border: 2px solid var(--acento-neon);
+    padding: 0.75rem;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    transition: all 0.3s ease;
+}
+
+.btn-jugar:hover {
+    background-color: var(--acento-neon);
+    color: var(--bg-principal);
+    box-shadow: 0 0 15px rgba(14, 165, 233, 0.4);
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: 1.5rem;
+    color: var(--texto-secundario);
+    font-size: 0.85rem;
+    border-top: 1px solid var(--borde);
+    background-color: #0b1121;
+}
+
+@media (max-width: 480px) {
+    header h1 { font-size: 1.8rem; }
+    main { padding: 1rem; }
+    .grid-juegos { grid-template-columns: 1fr; }
+}

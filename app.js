@@ -5,21 +5,23 @@ const listadoJuegos = [
         categoria: "matematicas",
         categoriaTexto: "Matemáticas",
         descripcion: "Semana 1: Aprendete las tablas de multiplicar",
-        url: "flascard-tablas.netlify.app"
+        url: "https://flascard-tablas.netlify.app"
+
+
     },
     {
         titulo: "En serio, sabes sumar",
         categoria: "matematicas",
         categoriaTexto: "Matemáticas",
         descripcion: "Semana 1: Practica sumas y restas con enteros",
-        url: "fc-enteros.netlify.app "
+        url: "https://fc-enteros.netlify.app "
     },
     {
         titulo: "Multiplicacion y potencias",
         categoria: "matematicas",
         categoriaTexto: "Matemáticas",
         descripcion: "Semana 1: Aprendete las tablas de multiplicar",
-        url: "flash-prekinder2.netlify.app"
+        url: "https://flash-prekinder2.netlify.app"
     }, 
 
    {
@@ -27,14 +29,14 @@ const listadoJuegos = [
         categoria: "matematicas",
         categoriaTexto: "Matemáticas",
         descripcion: "Semana 1: hay dos nuemros mal ubicados",
-        url: "cuadro-numero-intruso.netlify.app"
+        url: "https://cuadro-numero-intruso.netlify.app"
     },
     {
         titulo: "crucigrama numerico",
         categoria: "matematicas",
         categoriaTexto: "Matemáticas",
         descripcion: "Semana 1: completa con numeros del 1 al 9",
-        url: " crucigrama-numerico.netlify.app  "
+        url: " https://crucigrama-numerico.netlify.app  "
     },
     {
         titulo: "Evaluación de Jerarquias de operaciones",
@@ -65,7 +67,7 @@ const listadoJuegos = [
         categoria: "matematicas",
         categoriaTexto: "Matemáticas",
         descripcion: "Semana 7: Aprende fraccionarios",
-        url: "Lanzador de Números Fraccionarios      "
+        url: "https://Lanzador de Números Fraccionarios      "
     },
 //5
     {
@@ -80,7 +82,7 @@ const listadoJuegos = [
         categoria: "matematicas",
         categoriaTexto: "Matemáticas",
         descripcion: "Semana 5:  Aprende  potencias ",
-        url: "suite-flashcard-potencias-3niveles.netlify.app "
+        url: "https://suite-flashcard-potencias-3niveles.netlify.app "
     },
 //6
     {
@@ -88,14 +90,14 @@ const listadoJuegos = [
         categoria: "matematicas",
         categoriaTexto: "Matemáticas",
         descripcion: "Semana 7: Potencias y Radicacion",
-        url: "memorama-radicales-potencias.netlify.app"
+        url: "https://memorama-radicales-potencias.netlify.app"
     },
     {
         titulo: "Flash-Card Potencias",
         categoria: "matematicas",
         categoriaTexto: "Matemáticas",
         descripcion: "Semana 5:  Aprende  potencias ",
-        url: "suite-flashcard-potencias-3niveles.netlify.app "
+        url: "https://suite-flashcard-potencias-3niveles.netlify.app "
     },
 //7
     {
@@ -103,14 +105,14 @@ const listadoJuegos = [
         categoria: "matematicas",
         categoriaTexto: "Matemáticas",
         descripcion: "Semana 7: Atraviesa si puedes",
-        url: "atraviesa-notacion-cientifica.netlify.app"
+        url: "https://atraviesa-notacion-cientifica.netlify.app"
     },
     {
         titulo: "Intervalos",
         categoria: "matematicas",
         categoriaTexto: "Matemáticas",
         descripcion: "Semana 9:  Intervalos ",
-        url: "algebra-intervalos-1.netlify.app"
+        url: "https://algebra-intervalos-1.netlify.app"
     },
 
 //8
@@ -126,7 +128,7 @@ const listadoJuegos = [
         categoria: "matematicas",
         categoriaTexto: "Matemáticas",
         descripcion: "Semana 12:  QQ Ser Millonario ",
-        url: "qqsm-monomios.netlify.app"
+        url: "https://qqsm-monomios.netlify.app"
     },
 //9
     {
@@ -197,7 +199,7 @@ const listadoJuegos = [
         categoria: "estadistica",
         categoriaTexto: "Estadística",
         descripcion: "Semana5: suite-tendencia-central",
-        url: "suite-tendencia-central-3niveles.netlify.app"
+        url: "https://suite-tendencia-central-3niveles.netlify.app"
     },
     {
         titulo: "Cajas y Bigotes",
@@ -212,14 +214,9 @@ const listadoJuegos = [
         categoriaTexto: "Estadística",
         descripcion: "Tendencia central y dispersión",
         url: " https://hefaro.github.io/CalcEstadistica/"
-    },
-    {
-        titulo: "Unidad de Inteligencia Financiera",
-        categoria: "estadistica",
-        categoriaTexto: "Estadística",
-        descripcion: "Analiza tasas de interés ocultas, detecta anomalías en datos de créditos y resuelve el caso como un verdadero investigador.",
-        url: "./juegos/unidad-inteligencia/index.html"
     }
+    
+
 ];
 
 // Función para pintar las tarjetas en la página
